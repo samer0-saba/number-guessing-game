@@ -1,0 +1,108 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.game{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    width: 500px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5)
+}
+.game .myH1{
+
+    position: relative;
+    margin-bottom: 50px;
+    color: rgb(4, 28, 128);
+}
+.game .myH1::after{
+    content: "";
+    position: absolute;
+    bottom: -10px;          
+    left: 50%;             
+    transform: translateX(-50%); 
+    width: 200px;           
+    height: 4px;           
+    background-color: rgb(4, 28, 128);
+    border-radius: 2px;  
+}
+.game .myH2{
+    margin-top: 10px ;
+    font-size: 20px;
+    font-weight: 400;
+}
+.game input{
+    padding: 10px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    width: 50%;
+    text-align: center;
+    font-size: 30px;
+    border: rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.3)
+}
+
+.game .mySubmit{
+    margin: 10px 0;
+    font-size : 30px;
+    text-transform: uppercase;
+    padding: 10px;
+    border: 3px solid  rgb(4, 28, 128);
+    border-radius: 50px;
+    cursor: pointer;
+}
+.game .mySubmit:hover{
+    background-color: blue;
+}
+.game .myP{
+    margin-top: 10px ;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 0px;
+}
+.game .attempts{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: 20px 50px;
+}
+.game .attempts{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    
+}
+.playagainBtn{
+    font-size: 20px;
+    border: 3px solid rgb(4, 28, 128) ;
+    border-radius: 50px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.3);
+    margin-top: 50px;
+    padding : 20px;
+    cursor: pointer
+}
+
+.playagainBtn:hover{
+    background-color: rgb(64, 64, 250);
+}
+
